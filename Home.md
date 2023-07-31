@@ -1,4 +1,4 @@
-PROJECT TITLE: Online medical Resources Access (OMRA)
+**PROJECT TITLE: Online medical Resources Access (OMRA)**
 
 DESCRIPTION 
 
@@ -25,7 +25,10 @@ All registered users can be able to have contacts to available medical experts. 
 
 
 RISKS 
+
 Resisting users since the data shared is private.
+
 Costly as a result of internet access and in app purchases eg buying medicine. 
+
 Complicated to enable features. 
 
